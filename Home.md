@@ -1,0 +1,3 @@
+Welcome to OpenShop the **hell** out of your Nintendo Wii. This may seem like a slow process but for experimenting with the fundamentals of the OpenShop Channel and how the OpenShop Channel operates in itself. This wiki will guide you from start to finish on setting up everything required to get everything up and running.
+
+**PLEASE NOTE: AS OF RIGHT NOW THIS GUIDE _REQUIRES_ LINUX AND HAS NOT BEEN TESTED OR DONE FOR ANY OTHER PLATFORM. MORE INFORMATION FOR OTHER PLATFORMS WILL COME SOON.**
